@@ -9,7 +9,7 @@ Repositório criado para documentar a construção de um NotebookLM voltado aos 
 Este projeto foi desenvolvido durante o curso **"Treinando uma IA de Aprendizagem: Explore o Poder do NotebookLM"**, da **DIO**, com o objetivo de explorar o uso do Google NotebookLM como ferramenta de organização do conhecimento, pesquisa e apoio aos estudos.
 
 > 🔗 **NotebookLM:**  
-> **[INSERIR LINK AQUI]**
+> **https://notebooklm.google.com/notebook/323af972-cc9e-47a0-97d4-9a8d0d7cdb25**
 
 ---
 
